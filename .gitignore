@@ -1,0 +1,13 @@
+Debug/
+Release/
+.metadata/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+*.d
+.DS_Store
